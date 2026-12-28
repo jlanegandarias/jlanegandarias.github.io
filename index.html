@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<title>Jason Lane-Gandarias portfolio</title>
+<meta name="description" content="Mechanical engineering projects by Jason Lane-Gandarias, Loughborough University.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+/* Archivo font: SIL Open Font License 1.1 */
+@font-face{font-family:Archivo;src:url(archivo.woff2) format("woff2");font-weight:400 800;font-stretch:75% 125%;font-display:swap}
+:root{color-scheme:light;--ink:#10142e;--soft:#4c5170;--blue:#1a2be0;--pale:#e9ebfb;--hot:#e2330f;--line:#cfd3e6}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:16px;scroll-behavior:smooth}
+body{margin:0;background:#fff;color:var(--ink);font:16px/1.5 Archivo,"Segoe UI",Arial,sans-serif;overflow-x:clip}
+.band{padding:clamp(32px,3.8vw,48px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+h1,h2,h3{line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,3.9vw,48px);font-weight:800;font-stretch:112%}
+h2{font-size:clamp(27px,3.2vw,36px);font-weight:800;font-stretch:108%}
+h3{font-size:18px;font-weight:700;margin:0 0 8px}
+p{margin:0 0 10px;max-width:70ch}
+a{color:inherit;text-underline-offset:3px}
+a:focus-visible,button:focus-visible,svg:focus-visible{outline:3px solid var(--hot);outline-offset:3px}
+img{max-width:100%;height:auto;display:block}
+figure{margin:0}figcaption,.note{font-size:14px;color:var(--soft);margin-top:7px;max-width:64ch}
+.meta{font-size:15px;color:var(--soft);margin:6px 0 14px;max-width:none}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,3.6vw,44px)}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px clamp(22px,2.8vw,34px)}.three.sub>div{display:grid;grid-template-rows:subgrid;grid-row:span 2;row-gap:12px}
+.shots{display:flex;gap:18px;margin-top:18px}.shots figure{flex:var(--r) 1 0}.shots img{width:100%;aspect-ratio:var(--r);object-fit:cover}
+.tall{width:100%;aspect-ratio:1344/1480;object-fit:cover;object-position:top}
+.photo{width:100%;aspect-ratio:4/3;object-fit:cover}
+
+header{padding:20px max(5vw,16px) 0}
+h1 span{white-space:nowrap}
+.tiles{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:20px}
+.tile{text-decoration:none;font-size:15px;line-height:1.35}
+.tile img,.tile svg{width:100%;aspect-ratio:4/3;object-fit:cover;display:block;margin-bottom:10px}
+.tile b{display:block;font-size:17px;text-decoration:underline;text-underline-offset:3px}.tile:hover b{color:var(--blue)}
+.also{margin:10px 0 0;font-size:15px;max-width:none}.also a{display:inline-block;padding:9px 0;margin-left:16px}
+.hero{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,3.6vw,44px);align-items:center;padding-block:4px 16px}
+.hero figure{max-width:470px;justify-self:end;width:100%}
+.hero p{font-size:17px;line-height:1.45}.hero .who{font-weight:600;margin:10px 0 14px}
+.links{display:flex;flex-wrap:wrap;gap:6px 22px;font-weight:600}.links a{padding:10px 0}
+.hero img{width:100%}
+
+
+.nums{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin:0 0 20px}
+.nums b{display:block;font-size:clamp(26px,2.9vw,34px);font-weight:800;line-height:1.05;font-stretch:108%}
+.nums span{display:block;line-height:1.4;margin-top:4px;font-size:15px;color:var(--soft)}
+.strip{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.strip span{display:block;font-size:14px;color:var(--soft);line-height:1.35;margin-top:8px}.strip b{display:block;color:var(--ink);font-size:17px}
+.block{margin-bottom:28px}
+
+.pair{display:grid;gap:12px}.pair div{display:grid;grid-template-columns:minmax(0,1fr) 6.5em;gap:14px;align-items:center;line-height:1.35}.pair b{display:block;font-size:20px}
+.plot{width:100%;max-width:500px;display:block}.plot text{font:15px Archivo,"Segoe UI",sans-serif;fill:var(--ink)}.plot .tick{fill:var(--soft);font-size:14px}.plot text{paint-order:stroke;stroke:#fff;stroke-width:4px}.wide .row{grid-template-columns:9.8em minmax(0,1fr) 3.4em}.plot .key{font-weight:700}
+.more h2{margin-bottom:18px}.more h3{font-size:21px;line-height:1.15}.more h4{font-size:16px;margin:14px 0 2px}
+.web{display:grid;grid-template-columns:minmax(0,1fr) 150px;gap:24px;align-items:start}
+.row{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr) 4.9em;gap:10px;align-items:center;font-size:15px;padding:3px 0}
+.row u{display:block;height:18px;background:var(--blue);text-decoration:none}
+.row.b u{background:#aab2ee}.row b{text-align:right;font-variant-numeric:tabular-nums}
+.grp{font-weight:700;margin:14px 0 2px}
+
+.robot{background:var(--blue);color:#fff}
+.robot .meta,.robot .note{color:#dfe2ff}
+.rig{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:clamp(20px,3.6vw,44px);align-items:center;margin:16px 0 20px}
+#rig{width:100%;display:block;touch-action:pan-y pinch-zoom;cursor:grab;background:#1221bd}
+#rig:active{cursor:grabbing}#plat,#plat *{touch-action:none}
+.cable{padding:9px 0;border-bottom:1px solid #6f7bf0;font-size:15px}
+.cable div{display:flex;justify-content:space-between;gap:8px;font-variant-numeric:tabular-nums}
+.cable s{display:block;height:8px;background:#0f1ca8;margin-top:6px}.cable s i{display:block;height:100%;background:#ffd9cf}
+button{font:600 16px Archivo,"Segoe UI",sans-serif;min-height:44px;padding:0 20px;border:0;background:#fff;color:var(--blue);cursor:pointer}
+button.alt{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btns{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+
+.pale{background:var(--pale)}
+.pale .row.b u{background:#8f99e6}
+.pale .plot text{stroke:var(--pale)}
+footer{background:var(--ink);color:#fff}footer a{font-size:clamp(18px,3vw,24px);font-weight:600;overflow-wrap:anywhere}
+footer .links{flex-direction:column}
+
+@media(max-width:820px){.hero,.two,.rig,.three{grid-template-columns:minmax(0,1fr)}.three{gap:26px}.two.text{gap:0}.shots{flex-wrap:wrap}.shots figure{flex:1 1 40%}.shots figure:last-child{flex-basis:100%}.hero{padding-top:4px}.hero figure{justify-self:start}
+.tiles{grid-template-columns:minmax(0,1fr);gap:14px}.tile{display:grid;grid-template-columns:116px minmax(0,1fr);column-gap:16px;align-items:center}.tile img,.tile svg{margin:0}.also a{margin:0 16px 0 0}.also span{display:block}}
+@media(max-width:480px){.strip{gap:12px}#bracket .nums b{font-size:21px}.row{grid-template-columns:minmax(0,6.8em) minmax(0,1fr) 4.7em}.web{grid-template-columns:minmax(0,1fr) 100px;gap:14px}.web .row{grid-template-columns:4.6em minmax(0,1fr) 2em}.nums span{font-size:14px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="in">
+<div class="hero">
+<div>
+<h1>Jason <span>Lane-Gandarias</span></h1>
+<p class="who">Third-year MEng Mechanical Engineering student, Loughborough University</p>
+<p>I enjoy engineering problems that I don’t immediately know how to solve. Whether I’m learning a new analytical method, developing a design from scratch or investigating why a test didn’t match my prediction, I want to understand why.</p>
+<p>I like learning beyond what’s taught in lectures. For our five-person <a href="#bridge">bridge project</a>, I taught myself buckling analysis, and we built the lightest bridge in our year. I’m also happy to be proved wrong: when testing showed my <a href="#bracket">bracket</a> model was overly conservative, we took a third off its mass.</p>
+<p>I’m as happy working in a team as I am leading one. I contributed to material selection and manufacturing for our <a href="#fin">UAV fin</a> as part of an eight-person manufacturing team. In Costa Rica, I led a 13-person volunteer team on my assigned days, organising the work and communicating in Spanish with local firefighters and the community.</p>
+<p>I’ve gained industry experience in Spain, investigating a <a href="#internship">burst sewage pipe</a>, and I’m now developing a <a href="#robot">cable-driven parallel robot</a> as my individual project, combining mechanical design, mathematical modelling, electronics and control systems.</p>
+<div class="links"><a href="mailto:jason_lg01@outlook.com">jason_lg01@outlook.com</a><a href="https://www.linkedin.com/in/jason-lane-gandarias">LinkedIn</a></div>
+</div>
+<figure>
+<img src="img/bridge-press.jpg" width="1000" height="1101" alt="Jason in a lab coat and safety glasses, lining up an aluminium side truss under a press">
+<figcaption>Me at the press, lining up a side truss of our bridge to fold its edge.</figcaption>
+</figure>
+</div>
+<nav aria-label="Projects">
+<div class="tiles">
+<a class="tile" href="#bracket"><img src="img/scale.jpg" width="900" height="907" style="object-position:top" alt="Clear acrylic bracket on a lab scale"><span><b>Bracket</b>34% lighter after its first test</span></a>
+<a class="tile" href="#robot"><svg viewBox="-360 -270 720 540" role="img" aria-label="Diagram of a platform held by four cables in a frame"><rect x="-360" y="-270" width="720" height="540" fill="#1a2be0"/><rect x="-300" y="-200" width="600" height="400" fill="none" stroke="#fff" stroke-width="9"/><path d="M-300 200L95-55M300 200L125-55M300-200L125-85M-300-200L95-85" stroke="#fff" stroke-width="6"/><g fill="#fff"><circle cx="-300" cy="-200" r="20"/><circle cx="300" cy="-200" r="20"/><circle cx="300" cy="200" r="20"/><circle cx="-300" cy="200" r="20"/></g><rect x="85" y="-95" width="50" height="50" fill="#ff6a45" stroke="#fff" stroke-width="5"/></svg><span><b>Cable robot</b>A four-cable tension model you can drag</span></a>
+<a class="tile" href="#bridge"><img src="img/bridge-test.jpg" width="545" height="740" style="object-position:50% 12%" alt="Aluminium truss bridge on a test frame"><span><b>Bridge</b>Lightest in the year, top 15% for load</span></a>
+<a class="tile" href="#fin"><img src="img/uav.jpg" width="1600" height="992" alt="Render of a purple and white UAV"><span><b>UAV fin</b>42% lighter than solid carbon fibre. Team award for the X-wing design</span></a>
+<a class="tile" href="#load-cell"><img src="img/lc-rig.jpg" width="1188" height="890" alt="Load cell wired to a green amplifier board on a lab bench"><span><b>Load cell</b>Unknown mass found to ±3.8 g</span></a>
+</div>
+<p class="also"><span>Also:</span> <a href="#internship">Internship: a real-world sewage pipe burst</a><a href="#harness">Harness tests</a><a href="#freight">Freight energy</a></p>
+</nav>
+</div></header>
+
+<main>
+<section class="band" id="bracket"><div class="in">
+<h2>An acrylic bracket, one third lighter</h2>
+<p class="meta">Year 2, Oct 2025 – May 2026. Three-person team; I did the design and analysis of the bracket we built. Siemens NX, MATLAB, CNC.</p>
+<div class="two block">
+<div>
+<p>A 4 mm acrylic bracket had to hold 25 kg from a fixed grid of bolt holes. Low mass, high load and low deflection scored best, with a 25% bonus for failing between 25 and 30 kg.</p>
+<p>My MATLAB script solved the member forces for every allowed pair of fixing holes, which chose the layout. I refined the NX mesh until the displacement settled.</p>
+<p>We had two values for the acrylic’s stiffness (Young’s modulus). Modelling a tutorial bracket in NX and matching its measured displacement gave 1.5 GPa. Tensile tests gave about 3 GPa. We designed with the lower one, because removing material would be easier than adding it.</p>
+<p>Both brackets were CNC-milled from the same NX toolpaths, which I generated. We had no more acrylic, so we modified the second by hand with tools and glue.</p>
+</div>
+<div>
+<h3>The finished redesign</h3>
+<div class="nums">
+<div><b>−34%</b><span>mass, 20.27 g to 13.31 g</span></div>
+<div><b>30 kg</b><span>held without buckling, our highest test load</span></div>
+<div><b>0.44 mm</b><span>measured deflection at 25 kg</span></div>
+</div>
+<h3>Fourteen iterations to the first bracket</h3>
+<div class="strip" id="strip"></div>
+<p class="note">Predicted buckling loads at 1.5 GPa. Target: 245 N (25 kg).</p>
+</div>
+</div>
+
+<div class="three sub">
+<div>
+<div><h3>What the first test changed</h3>
+<p>The first bracket held 30 kg (294 N), so the 262 N prediction was too low. For buckling, we switched to the 3 GPa value. The prediction became 525 N, which confirmed there was material to remove.</p></div>
+<figure>
+<div class="pair"><div><img src="img/buckle-14.png" width="1306" height="705" alt="Buckling plot of the first bracket, a wide triangular plate with four small holes"><span><b>525 N</b>First bracket</span></div><div><img src="img/bracket-final.png" width="1308" height="707" alt="Buckling plot of the redesign, two slim arms meeting at the loaded hole"><span><b>249 N</b>Redesign</span></div></div>
+<figcaption>Both predicted at about 3 GPa.</figcaption>
+</figure>
+</div>
+<div>
+<div><h3>Filing down the second bracket</h3>
+<p>The redesign also held 30 kg. Its 249 N prediction was still too low and we missed the bonus. It bent less than about 80% of other teams’ brackets, but was 20.6% heavier than the class average. Next time I’d test to find out how and when it buckles.</p></div>
+<figure><img style="width:100%;aspect-ratio:9/8;object-fit:cover;object-position:top" src="img/scale.jpg" width="900" height="907" alt="Clear acrylic bracket on a lab scale reading 13.31 grams"></figure>
+</div>
+<div>
+<div><h3>Deflection: model against test</h3>
+<p>On the first bracket the model read about 15% low at 10 and 15 kg but 6% high at 25 kg. For the redesign it predicted 0.53 mm at 25 kg and we measured 0.44 mm.</p></div>
+<figure><div id="ld1"></div><figcaption>First bracket, modelled at 1.5 GPa. The redesign’s 0.53 mm comes from a 13.6 g model.</figcaption></figure>
+</div>
+</div>
+</div></section>
+
+<section class="band robot" id="robot"><div class="in">
+<h2>Designing a robot that moves on four cables</h2>
+<p class="meta">Year 3 individual project, Oct 2026 – May 2027. In progress. MATLAB, Siemens NX.</p>
+<p>Four motors will wind cables to move a small platform in an upright frame. Cables can only pull, so all four must stay in tension. Drag the platform to see how each responds.</p>
+<div class="rig">
+<svg id="rig" viewBox="-335 -235 670 470" tabindex="0" role="application" aria-label="Cable robot model, front view. Drag the platform or use the arrow keys to move it."></svg>
+<div><p class="note" style="margin:0 0 6px">Cable length change and tension, without the platform’s weight</p><div id="cables" aria-live="off"></div>
+<div class="btns"><button id="play" type="button">Trace the path</button><button id="home" class="alt" type="button">Return home</button></div></div>
+</div>
+<div class="three">
+<div><h3>The model</h3><p>This is a browser version of my MATLAB models: 600 × 400 mm frame, 5 N preferred tension, assumed limits of 1 and 20 N.</p></div>
+<div><h3>What it has told me</h3><p>Before platform weight, keeping the whole platform inside 500 × 300 mm needs at most 7.7 N per cable. Stretching that to 550 × 350 mm more than doubles it, to 16.5 N.</p></div>
+<div><h3>As of December 2026</h3><p>I’ve done the kinematics and static-force calculations and ordered parts for a two-motor, one-axis prototype. The target is ±5 mm positioning.</p></div>
+</div>
+</div></section>
+
+<section class="band" id="bridge"><div class="in">
+<h2>A 788 g aluminium bridge, loaded until it failed at 145 kg</h2>
+<p class="meta">Year 1, five-person team, Sep 2024 – May 2025. I did the static and buckling analysis.</p>
+<div class="two text">
+<div>
+<p>I researched buckling myself and did the calculations by hand, before the course had taught buckling or FEA. We were allowed one waterjet-cut piece, so we designed the more complicated geometry as a flat pack that folded into shape.</p>
+<p>We made the simpler parts by hand. We marked them out with a height gauge, cut them with a guillotine, hand saw and foot-operated punch, then smoothed the edges on disc and belt sanders. Folds were made on a hand press. Parts were clamped together for drilling so the holes lined up.</p>
+</div>
+<div>
+<p>The targets were 800 g and less than 5 mm of deflection at 30 kg over an 850 mm span. On test it deflected 1.19 mm. Measured deflections were about 12 times the hand calculation.</p>
+<p>At 145 kg the smallest compression member buckled, the one we had predicted would fail. Its folded edges were too short, so I’d lengthen those first.</p>
+<p>It was the lightest bridge in the year and in the top 15% for load, about 200 g lighter than any other bridge in that group.</p>
+</div>
+</div>
+<div class="shots">
+<figure style="--r:.92"><img src="img/bridge-test.jpg" width="545" height="740" style="object-position:50% 20%" alt="Curved-top aluminium truss bridge on a black test frame, pulled down at its centre with a dial gauge above"><figcaption>On test, pulled down from below.</figcaption></figure>
+<figure style="--r:1.6"><img src="img/bridge-cad.png" width="1221" height="742" alt="CAD model of the bridge with a cross-braced top"><figcaption>The final assembly in NX.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band pale" id="internship"><div class="in">
+<h2>Internship: investigating a real-world sewage pipe burst</h2>
+<p class="meta">Engineering intern on the team at Activa Ingenieros, an engineering firm in Bilbao, Spain. Three weeks, Jul 2025.</p>
+<div class="two text">
+<div>
+<p>A sewage pipe encased in reinforced concrete had burst and was leaking into a river. I modelled it in AutoCAD and ran the structural analysis in CYPE. The cause was gradual wear at a bend, where stress is high.</p>
+<p>I proposed replacing the damaged section, reinforcing the concrete around the bend with steel rods and inspecting along the pipe for early wear and cracking.</p>
+</div>
+<div>
+<p>Across three live projects, I checked what the regulations allowed for foundation depth, pillar width and spacing, materials and adhesives.</p>
+<p>I visited construction sites and worked with clients in Spanish and English.</p>
+</div>
+</div>
+</div></section>
+
+<section class="band" id="fin"><div class="in">
+<div class="two" style="align-items:center">
+<div>
+<h2>A lighter fin for a UAV</h2>
+<p class="meta">Loughborough University UAV Team, Sep 2025 – Aug 2026.</p>
+<p>In an eight-person manufacturing team, I chose the fin’s material, cut the Nomex and carbon-fibre sheets, made the fin and fitted it.</p>
+<p>The fin has a honeycomb Nomex core between two carbon-fibre skins, which made it 42% lighter than a solid carbon-fibre one.</p>
+<p>The team’s X-wing design won the Innovation Award at the IMechE UAS Challenge. We chose that layout as a group.</p>
+</div>
+<figure><img src="img/uav.jpg" width="1600" height="992" alt="Render of a purple and white UAV with small front wings, larger rear wings and one upright tail fin"><figcaption>The team’s render of VESPA. The fin is the upright tail piece.</figcaption></figure>
+</div>
+</div></section>
+
+<section class="band pale" id="load-cell"><div class="in">
+<h2>Testing and calibrating a load-cell circuit</h2>
+<p class="meta">Year 3 individual coursework, Oct – Dec 2026. ESP32, C++, oscilloscope, circuit analysis.</p>
+<div class="two block">
+<div>
+<p>Before collecting any data, I inspected the PCB against its schematic. Three resistors differed from their specified values, so the circuit’s gain was about 1,100 instead of 2,380. I reported the discrepancies as a fault and based my analysis on the circuit as built.</p>
+<p>I then worked out how output voltage should change with applied mass, following the signal from the Wheatstone bridge through two amplifier stages, a low-pass filter and a buffer. Theory gave 1.07 mV per gram.</p>
+<p>Calibrating with known masses gave 0.97 mV per gram. That is about 9% lower, within the load cell’s ±10% output tolerance. The response was linear up to 400 g (R² above 0.999).</p>
+<p>The output reached saturation at about 500 g, where the final buffer runs out of supply voltage. I adapted the code to reject saturated readings and keep loads within 450 g. I also recommended a lower gain.</p>
+</div>
+<figure><img class="photo" style="aspect-ratio:16/9;object-position:50% 60%" src="img/lc-rig.jpg" width="1188" height="890" alt="Load cell with a white weighing platform, wired to a green amplifier board and ESP32 beside a bench power supply"><figcaption>The load cell, amplifier board and ESP32.</figcaption></figure>
+</div>
+<div class="three">
+<div><h3>Voltage against mass</h3><div id="vm"></div></div>
+<div><h3>Hysteresis</h3>
+<p>I loaded and unloaded the cell in 100 g steps up to 400 g. Loading and unloading readings differed by at most 0.6 g, which is at the noise level and well inside the 2.5 g datasheet limit.</p>
+<h3 style="margin-top:18px">Creep and drift</h3>
+<p>I held 400 g on the cell for five minutes. The reading changed by 0.05 g, too little to tell apart from noise. The zero drifted by up to 3.6 g over the session, so I took zero readings before and after each measurement to cancel it.</p></div>
+<div><h3>Measuring an unknown mass</h3>
+<div class="nums" style="grid-template-columns:repeat(2,minmax(0,1fr));margin:0 0 12px"><div><b>238.6 g</b><span>±3.8 g at about 95% confidence</span></div><div><b>±1.6 g</b><span>range of error in the final session’s 300 g checks</span></div></div>
+<p>This is the average of five measurements. I combined the uncertainties from repeatability, calibration and the reference masses. The masses were the largest source, as they weren’t certified.</p></div>
+</div>
+</div></section>
+
+<section class="band more"><div class="in">
+<h2>More work</h2>
+<div class="two">
+<div id="harness">
+<h3>Testing webbing for a climbing harness</h3>
+<p class="meta">Year 2 team project on a brief from Frazer-Nash, Oct 2025 – Mar 2026.</p>
+<p>I researched tests, prepared samples in the different conditions, analysed the results and proposed a conclusion. The team tensile-tested 17 polyester and nylon samples: some untreated, others cut or exposed to salt water or to acid or alkali to simulate sweat.</p>
+<p>Nylon was stronger. We recommended polyester because it was stiffer, cheaper and more consistent. Its damage was also easier to see.</p>
+<h4>Approximate load carried, kN</h4>
+<div class="web"><div id="web"></div>
+<figure><img src="img/tensile.jpg" width="315" height="527" alt="Black nylon webbing with a cut edge held in the grips of a tensile testing machine"><figcaption>A cut nylon sample.</figcaption></figure></div>
+<p class="note">Some samples slipped in the grips or broke near them, so these are probably underestimates, not harness ratings.</p>
+</div>
+<div id="freight">
+<h3>Battery lorries for UK freight</h3>
+<p class="meta">Year 3 individual coursework, Oct – Dec 2026.</p>
+<p>I compared ways to cut emissions from UK lorries over 3.5 tonnes and recommended battery-electric, starting with rigid lorries that return to a depot.</p>
+<p>A full switch would need about 9.4% of UK electricity and policy to close a 23% gap in ownership cost. Renewable diesel (HVO) emits slightly less today, but would take about 12 times the UK’s 2025 supply.</p>
+<h4>Emissions, gCO₂e per tonne of goods moved 1 km</h4>
+<div id="esa" class="wide"></div>
+<p class="note">Model results, including fuel and power production. Hydrogen is made with grid electricity. The 2035 figures use one of the cleaner grid forecasts.</p>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer class="band"><div class="in">
+<h2>Get in touch</h2>
+<div class="links" style="margin-top:18px"><a href="mailto:jason_lg01@outlook.com">jason_lg01@outlook.com</a><a href="https://www.linkedin.com/in/jason-lane-gandarias">linkedin.com/in/jason-lane-gandarias</a></div>
+</div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+$('strip').innerHTML=[['1','49'],['8','96'],['14','262']]
+ .map(([i,n])=>`<div><img src="img/buckle-${i}.png" alt="Buckling plot of iteration ${i}"><span><b>${n} N</b>Iteration ${i}${i==14?', the first bracket':''}</span></div>`).join('');
+// Load-deflection plots: x is load (kg), y is deflection (mm)
+const X=k=>40+k*11.4,Y=d=>246-d*350;
+const plot=(id,label,meas,model,extra)=>{
+ const line=(p,c,dash)=>`<polyline points="${p.map(([k,d])=>X(k)+','+Y(d)).join(' ')}" fill="none" stroke="${c}" stroke-width="2.5" ${dash?'stroke-dasharray="7 5"':''}/>`;
+ const pts=(p,c,f,n)=>p.map(([k,d])=>`<circle cx="${X(k)}" cy="${Y(d)}" r="5" fill="${f}" stroke="${c}" stroke-width="2.5"><title>${n}: ${d} mm at ${k} kg</title></circle>`).join('');
+ $(id).innerHTML=`<svg class="plot" viewBox="0 0 400 296" role="img" aria-label="${label}"><text x="0" y="14" class="tick">Deflection, mm</text>`
+  +[0,.2,.4,.6].map(d=>`<line x1="40" x2="392" y1="${Y(d)}" y2="${Y(d)}" stroke="${d?'#cfd3e6':'#10142e'}" stroke-width="${d?1:2}"/><text x="32" y="${Y(d)+5}" text-anchor="end" class="tick">${d}</text>`).join('')
+  +[0,5,10,15,20,25,30].map(k=>`<text x="${X(k)}" y="267" text-anchor="middle" class="tick">${k}</text>`).join('')
+  +`<text x="${X(15)}" y="290" text-anchor="middle" class="tick">Load, kg</text>`
+  +line(model,'#e2330f',1)+line(meas,'#1a2be0')+pts(model,'#e2330f','#fff','Model')+pts(meas,'#1a2be0','#1a2be0','Measured')
+  +extra.map(([k,d,t,a,c])=>`<text x="${X(k)}" y="${Y(d)}" text-anchor="${a}" class="${c||''}">${t}</text>`).join('')+'</svg>';
+};
+const kg=[5,10,15,20,25,30],z=a=>a.map((d,i)=>[kg[i],d]);
+plot('ld1','First bracket, deflection against load. Measured: 0.05, 0.20, 0.30, 0.34, 0.40 and 0.46 mm at 5 to 30 kg. Model: 0.082 mm at 5 kg, 0.17 at 10, 0.255 at 15, 0.424 at 25 and 0.509 at 30.',z([.05,.2,.3,.34,.4,.46]),[[5,.082],[10,.17],[15,.255],[25,.424],[30,.509]],[[13.6,.335,'Measured','end','key'],[17.5,.215,'Model','start','key'],[24.6,.47,'0.42','end'],[25.4,.335,'0.40','start']]);
+const bars=(id,rows,max,u)=>$(id).innerHTML=rows.map(([l,v,c])=>v===undefined?`<div class="grp">${l}</div>`:`<div class="row ${c||''}"><span>${l}</span><u style="width:${v/max*100}%"></u><b>${v}${u}</b></div>`).join('');
+bars('esa',[['Diesel','129.6'],['Hydrogen, 2025 grid','67.8'],['Hydrogen, 2035 grid','9.9','b'],['Battery, 2025 grid','28.6'],['Battery, 2035 grid','4.2','b'],['Renewable diesel','25.4']],130,'');
+bars('web',[['Uncut samples, at least'],['Nylon','2.1'],['Polyester','1.8','b'],['Cut to about half width'],['Nylon','1.5'],['Polyester','0.9','b']],2.2,'');
+// Load cell: change in output voltage (mV) against added mass (g)
+const VX=g=>46+g*.56,VY=v=>232-v*.32,vm=[[0,0],[100,98.3],[200,196.8],[300,291.3],[400,390],[500,481.9],[600,485.8]];
+$('vm').innerHTML=`<svg class="plot" viewBox="0 0 400 282" role="img" aria-label="Change in output voltage against added mass. Theory is a straight line reaching 640 mV at 600 g. Measured: 98, 197, 291, 390 and 482 mV at 100 to 500 g, then flat at 486 mV at 600 g, where the output is saturated."><text x="0" y="14" class="tick">Change in output, mV</text>`
+ +[0,200,400,600].map(v=>`<line x1="46" x2="392" y1="${VY(v)}" y2="${VY(v)}" stroke="${v?'#c3c8e6':'#10142e'}" stroke-width="${v?1:2}"/><text x="38" y="${VY(v)+5}" text-anchor="end" class="tick">${v}</text>`).join('')
+ +[0,100,200,300,400,500,600].map(g=>`<text x="${VX(g)}" y="253" text-anchor="middle" class="tick">${g}</text>`).join('')
+ +`<text x="${VX(300)}" y="276" text-anchor="middle" class="tick">Added mass, g</text><path d="M${VX(0)} ${VY(0)}L${VX(600)} ${VY(640.3)}" stroke="#e2330f" stroke-width="2.5" stroke-dasharray="7 5"/>`
+ +`<polyline points="${vm.map(([g,v])=>VX(g)+','+VY(v)).join(' ')}" fill="none" stroke="#1a2be0" stroke-width="2.5"/>`+vm.map(([g,v])=>`<circle cx="${VX(g)}" cy="${VY(v)}" r="5" fill="#1a2be0"><title>${v} mV at ${g} g</title></circle>`).join('')
+ +`<text x="${VX(395)}" y="${VY(478)}" text-anchor="end" class="key">Theory</text><text x="${VX(330)}" y="${VY(262)}" class="key">Measured</text><text x="${VX(600)+6}" y="${VY(425)}" text-anchor="end">Saturated</text></svg>`;
+
+// Cable robot: port of the MATLAB inverse-kinematics and static-tension models (mm, N)
+const F=[[-300,-200],[300,-200],[300,200],[-300,200]],A=[[-15,-15],[15,-15],[15,15],[-15,15]],names=['Lower left','Lower right','Upper right','Upper left'];
+const solve=(x,y)=>{
+ const c=F.map((f,i)=>{const dx=f[0]-x-A[i][0],dy=f[1]-y-A[i][1],L=Math.hypot(dx,dy),ux=dx/L,uy=dy/L;return{L,ux,uy,m:(A[i][0]*uy-A[i][1]*ux)/30}});
+ // The one tension pattern that leaves zero net force and moment (null space of the 3x4 matrix)
+ const det=(a,b,d)=>a.ux*(b.uy*d.m-d.uy*b.m)-b.ux*(a.uy*d.m-d.uy*a.m)+d.ux*(a.uy*b.m-b.uy*a.m);
+ let n=[det(c[1],c[2],c[3]),-det(c[0],c[2],c[3]),det(c[0],c[1],c[3]),-det(c[0],c[1],c[2])];
+ if(n[0]<0)n=n.map(v=>-v);
+ const k=5*n.reduce((a,b)=>a+b,0)/n.reduce((a,b)=>a+b*b,0),lo=Math.max(...n.map(v=>1/v)),hi=Math.min(...n.map(v=>20/v));
+ const ok=n.every(v=>v>0)&&lo<=hi,a=Math.min(Math.max(k,lo),hi);
+ return{L:c.map(v=>v.L),T:ok?n.map(v=>v*a):null};
+};
+window.cdpr=solve;
+const H=solve(0,0).L,svg=$('rig'),at=t=>[150*Math.sin(t),100*Math.sin(2*t)];
+let P=[110,70],run=0,t0=0;
+const path=Array.from({length:121},(_,i)=>{const[x,y]=at(i/120*2*Math.PI);return`${x.toFixed(1)},${(-y).toFixed(1)}`}).join(' ');
+svg.innerHTML=`<rect x="-300" y="-200" width="600" height="400" fill="none" stroke="#fff" stroke-width="5"/><polyline points="${path}" fill="none" stroke="#8d97ff" stroke-width="2.5" stroke-dasharray="7 7"/>`
+ +F.map((_,i)=>`<line id="c${i}" stroke="#fff"/>`).join('')+F.map(f=>`<circle cx="${f[0]}" cy="${-f[1]}" r="15" fill="#fff"/><circle cx="${f[0]}" cy="${-f[1]}" r="5" fill="#1a2be0"/>`).join('')
+ +`<g id="plat"><circle r="64" fill="transparent"/><rect x="-15" y="-15" width="30" height="30" fill="#ff6a45" stroke="#fff" stroke-width="2.5"/></g>`;
+$('cables').innerHTML=names.map((n,i)=>`<div class="cable"><div><b>${n}</b><span id="o${i}"></span></div><s><i id="b${i}"></i></s></div>`).join('');
+const draw=()=>{
+ const r=solve(...P);$('plat').setAttribute('transform',`translate(${P[0]} ${-P[1]})`);
+ F.forEach((f,i)=>{const l=$('c'+i),T=r.T?r.T[i]:0;l.setAttribute('x1',f[0]);l.setAttribute('y1',-f[1]);l.setAttribute('x2',P[0]+A[i][0]);l.setAttribute('y2',-P[1]-A[i][1]);l.setAttribute('stroke-width',(1.2+T*.55).toFixed(2));
+  const d=Math.round(r.L[i]-H[i]);$('o'+i).textContent=`${d>0?'+':d<0?'−':''}${Math.abs(d)} mm, ${r.T?T.toFixed(1)+' N':'out of limits'}`;$('b'+i).style.width=T/20*100+'%'});
+};
+const stop=()=>{run=0;$('play').textContent='Trace the path'},put=(x,y)=>{P=[Math.max(-260,Math.min(260,x)),Math.max(-160,Math.min(160,y))];draw()};
+const step=n=>{if(!run)return;const s=(n-t0)/12000;if(s>=1){put(0,0);stop();return}put(...at(s*2*Math.PI));requestAnimationFrame(step)};
+$('play').onclick=()=>{if(run)return stop();run=1;$('play').textContent='Stop';t0=performance.now();requestAnimationFrame(step)};
+$('home').onclick=()=>{stop();put(0,0)};
+// Mouse: press anywhere to move the platform. Touch: drag from the platform only, so the page still scrolls.
+let off=[0,0];
+const pt=e=>{const q=new DOMPoint(e.clientX,e.clientY).matrixTransform(svg.getScreenCTM().inverse());return[q.x,-q.y]},drag=e=>{const[x,y]=pt(e);put(x+off[0],y+off[1])};
+svg.addEventListener('pointerdown',e=>{const touch=e.pointerType==='touch';if(touch&&!$('plat').contains(e.target))return;stop();const[x,y]=pt(e);off=touch?[P[0]-x,P[1]-y]:[0,0];svg.setPointerCapture(e.pointerId);drag(e)});
+svg.addEventListener('pointermove',e=>{if(svg.hasPointerCapture(e.pointerId))drag(e)});
+$('plat').addEventListener('touchstart',e=>e.preventDefault(),{passive:false});
+svg.addEventListener('keydown',e=>{const d={ArrowLeft:[-10,0],ArrowRight:[10,0],ArrowUp:[0,10],ArrowDown:[0,-10]}[e.key];if(d){e.preventDefault();stop();put(P[0]+d[0],P[1]+d[1])}});
+draw();
+}
+</script>
+</body>
+</html>
